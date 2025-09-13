@@ -1,0 +1,9 @@
+.hero-section {
+  position: relative;
+  width: 100%;
+  min-height: 600px;
+  background-image: url("/background_img.svg"); 
+  background-size: cover;    
+  background-position: center center; 
+  background-repeat: no-repeat; 
+}
